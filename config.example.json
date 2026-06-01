@@ -1,0 +1,16 @@
+{
+  "vaultPath": "D:\\path\\to\\your\\ObsidianVault",
+  "feishuRootFolderToken": "你的飞书根目录 token（从飞书文件夹链接获取）",
+  "appId": "cli_xxxxxxxxxxxxxxxx",
+  "appSecret": "你的飞书自建应用 App Secret",
+  "redirectUri": "http://127.0.0.1:3333/callback",
+  "userAccessToken": "",
+  "refreshToken": "",
+  "exclude": [
+    ".trash",
+    ".obsidian",
+    ".git"
+  ],
+  "maxDirectUploadMB": 20,
+  "lastRefreshTime": ""
+}

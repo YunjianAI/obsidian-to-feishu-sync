@@ -1,0 +1,27 @@
+# 敏感配置（含真实 token / appSecret / appId / 个人路径）
+config.json
+
+# 同步状态（含飞书文件 ID 与个人目录结构，1MB+）
+state.json
+
+# 日志
+refresh-log.txt
+sync.log
+*.log
+
+# 测试 / 临时推送文件（可能是个人笔记内容）
+_pushtest_*.md
+
+# 备份
+*.bak
+
+# 本地定时任务脚本（含个人机器路径，按需自建）
+run_sync.vbs
+run_sync.bat
+
+# 依赖
+node_modules/
+
+# 系统
+.DS_Store
+Thumbs.db
